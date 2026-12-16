@@ -1,0 +1,14 @@
+[package]
+name = "rnsamp-dl-compat"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rnsamp_dl_compat"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+strip = true
